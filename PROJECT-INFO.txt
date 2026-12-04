@@ -1,0 +1,5 @@
+COMP-584 Project 6 — Learn You Node
+Student initials: av
+13 commented exercise solutions plus helper module for exercise 6.
+All JavaScript files passed Node.js syntax checks. Local smoke tests cover all 13 exercise behaviors.
+The genuine learnyounode completion screenshot and GitHub publication remain student-side submission steps.

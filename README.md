@@ -10,7 +10,7 @@ This repository contains commented Node.js solutions for all 13 exercises listed
 
 ![Learn You Node workshop completion screenshot](screenshots/learnyounode-completed.png)
 
-## Requirements
+## Requirements (add ".cmd" if it doesn't work)
 
 - Install a current supported Node.js release.
 - Install the workshop globally:
